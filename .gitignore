@@ -1,0 +1,4 @@
+demo/.env
+venv/
+__pycache__/
+demo/reports/
